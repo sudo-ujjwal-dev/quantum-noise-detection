@@ -35,7 +35,6 @@ Using Qiskit and AerSimulator, this project compares ideal quantum simulations w
 - Python
 - Qiskit
 - Qiskit Aer
-- NumPy
 - Matplotlib
 
 ## Key Learning Outcomes
@@ -60,4 +59,4 @@ GitHub: https://github.com/sudo-ujjwal-dev
 
 Developed as part of Qiskit Fall Fest 2026 at Pokhara.
 
-🚧 Educational project under development.
+
